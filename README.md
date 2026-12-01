@@ -20,7 +20,7 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 foods
 
 ## PROGRAM
-'''admin.py
+~~~admin.py
 from django.contrib import admin
 from .models import swiggy,swiggyAdmin
 admin.site.register(swiggy,swiggyAdmin)
@@ -34,7 +34,7 @@ class swiggy(models.Model):
     rating=models.FloatField()
 
 class swiggyAdmin(swiggy.swiggyAdmin):
-    list_display=('fname','rate','fno','rating')'''
+    list_display=('fname','rate','fno','rating')~~~
 
 
 ## OUTPUT
