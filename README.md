@@ -34,8 +34,8 @@ class swiggy(models.Model):
     rating=models.FloatField()
 
 class swiggyAdmin(swiggy.swiggyAdmin):
-    list_display=('fname','rate','fno','rating')~~~
-
+    list_display=('fname','rate','fno','rating')
+~~~
 
 ## OUTPUT
 
